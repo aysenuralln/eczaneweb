@@ -1,0 +1,64 @@
+﻿@model EczaneOtomasyonMVC.Models.Ilac
+
+@{
+    ViewData["Title"] = "İlaç Düzenle";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+@if (TempData["Hata"] != null)
+{
+    <div class="alert alert-danger">@TempData["Hata"]</div>
+}
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="IlacID" />
+
+    <div class="form-group">
+        <label asp-for="IlacAdi"></label>
+        <input asp-for="IlacAdi" class="form-control" />
+        <span asp-validation-for="IlacAdi" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="KategoriID">Kategori</label>
+        <select asp-for="KategoriID" class="form-control" asp-items="ViewBag.Kategoriler"></select>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="TedarikciID">Tedarikçi</label>
+        <select asp-for="TedarikciID" class="form-control" asp-items="ViewBag.Tedarikciler"></select>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Adet"></label>
+        <input asp-for="Adet" class="form-control" />
+        <span asp-validation-for="Adet" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="KritikAdet"></label>
+        <input asp-for="KritikAdet" class="form-control" />
+        <span asp-validation-for="KritikAdet" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="SonTuketim"></label>
+        <input asp-for="SonTuketim" class="form-control" type="date" />
+        <span asp-validation-for="SonTuketim" class="text-danger"></span>
+    </div>
+    <div class="form-group ">
+        <label asp-for="Barkod"></label>
+        <input asp-for="Barkod" class"form-control" type="nvarchar" />
+        <span asp-validation-for="Barkod" class="text-danger"></span>
+    </div>
+    <button type="submit" class="btn btn-primary">Kaydet</button>
+    <a asp-action="Index" class="btn btn-secondary">İptal</a>
+   
+</form>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

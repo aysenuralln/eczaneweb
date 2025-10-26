@@ -1,0 +1,121 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = EczaneOtomasyonMVC
+build_property.RootNamespace = EczaneOtomasyonMVC
+build_property.ProjectDir = C:\Users\aysenur\Desktop\denemeler\EczaneOtomasyonMVC\EczaneOtomasyonMVC\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\aysenur\Desktop\denemeler\EczaneOtomasyonMVC\EczaneOtomasyonMVC
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/aysenur/Desktop/denemeler/EczaneOtomasyonMVC/EczaneOtomasyonMVC/Views/CalisanPanel/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQ2FsaXNhblBhbmVsXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/aysenur/Desktop/denemeler/EczaneOtomasyonMVC/EczaneOtomasyonMVC/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/aysenur/Desktop/denemeler/EczaneOtomasyonMVC/EczaneOtomasyonMVC/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/aysenur/Desktop/denemeler/EczaneOtomasyonMVC/EczaneOtomasyonMVC/Views/Ilac/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSWxhY1xDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/aysenur/Desktop/denemeler/EczaneOtomasyonMVC/EczaneOtomasyonMVC/Views/Ilac/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSWxhY1xEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/aysenur/Desktop/denemeler/EczaneOtomasyonMVC/EczaneOtomasyonMVC/Views/Ilac/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSWxhY1xEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/aysenur/Desktop/denemeler/EczaneOtomasyonMVC/EczaneOtomasyonMVC/Views/Ilac/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSWxhY1xFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/aysenur/Desktop/denemeler/EczaneOtomasyonMVC/EczaneOtomasyonMVC/Views/Ilac/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSWxhY1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/aysenur/Desktop/denemeler/EczaneOtomasyonMVC/EczaneOtomasyonMVC/Views/Ilac/KritikStok.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSWxhY1xLcml0aWtTdG9rLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/aysenur/Desktop/denemeler/EczaneOtomasyonMVC/EczaneOtomasyonMVC/Views/Kategori/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcS2F0ZWdvcmlcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/aysenur/Desktop/denemeler/EczaneOtomasyonMVC/EczaneOtomasyonMVC/Views/Kullanici/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcS3VsbGFuaWNpXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/aysenur/Desktop/denemeler/EczaneOtomasyonMVC/EczaneOtomasyonMVC/Views/Kullanici/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcS3VsbGFuaWNpXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/aysenur/Desktop/denemeler/EczaneOtomasyonMVC/EczaneOtomasyonMVC/Views/Kullanici/Liste.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcS3VsbGFuaWNpXExpc3RlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/aysenur/Desktop/denemeler/EczaneOtomasyonMVC/EczaneOtomasyonMVC/Views/Kullanici/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcS3VsbGFuaWNpXExvZ2luLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/aysenur/Desktop/denemeler/EczaneOtomasyonMVC/EczaneOtomasyonMVC/Views/Satis/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2F0aXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/aysenur/Desktop/denemeler/EczaneOtomasyonMVC/EczaneOtomasyonMVC/Views/Satis/YeniSatis.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2F0aXNcWWVuaVNhdGlzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/aysenur/Desktop/denemeler/EczaneOtomasyonMVC/EczaneOtomasyonMVC/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/aysenur/Desktop/denemeler/EczaneOtomasyonMVC/EczaneOtomasyonMVC/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/aysenur/Desktop/denemeler/EczaneOtomasyonMVC/EczaneOtomasyonMVC/Views/Tedarikci/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVGVkYXJpa2NpXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/aysenur/Desktop/denemeler/EczaneOtomasyonMVC/EczaneOtomasyonMVC/Views/YoneticiPanel/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcWW9uZXRpY2lQYW5lbFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/aysenur/Desktop/denemeler/EczaneOtomasyonMVC/EczaneOtomasyonMVC/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/aysenur/Desktop/denemeler/EczaneOtomasyonMVC/EczaneOtomasyonMVC/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/aysenur/Desktop/denemeler/EczaneOtomasyonMVC/EczaneOtomasyonMVC/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-q0vy0foixp

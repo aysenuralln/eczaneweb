@@ -1,0 +1,25 @@
+﻿@model List<EczaneOtomasyonMVC.Models.Kategori>
+
+@{
+    ViewData["Title"] = "Kategori Listesi";
+}
+
+<h2>Kategori Listesi</h2>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Kategori Adı</th>
+            
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var kategori in Model)
+        {
+            <tr>
+                <td>@kategori.KategoriAdi</td>
+                
+            </tr>
+        }
+    </tbody>
+</table>

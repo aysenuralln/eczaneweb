@@ -1,0 +1,32 @@
+﻿@model List<EczaneOtomasyonMVC.Models.Kullanici>
+@{
+    ViewData["Title"] = "Kullanıcı Listesi";
+    var rol = Context.Session.GetString("Rol");
+}
+
+<h2>Kullanıcı Listesi</h2>
+
+@if (rol == "Yönetici")
+{
+    <a class="btn btn-primary mb-3" asp-controller="Kullanici" asp-action="Create">Yeni Kullanıcı Ekle</a>
+}
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Ad Soyad</th>
+            <th>Kullanıcı Adı</th>
+            <th>Rol</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.AdSoyad</td>
+                <td>@item.KullaniciAdi</td>
+                <td>@item.Rol</td>
+            </tr>
+        }
+    </tbody>
+</table>

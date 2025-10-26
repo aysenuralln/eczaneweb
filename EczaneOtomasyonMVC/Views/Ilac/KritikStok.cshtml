@@ -1,0 +1,40 @@
+﻿@model IEnumerable<EczaneOtomasyonMVC.Models.Ilac>
+
+@{
+    ViewData["Title"] = "Kritik Stoktaki İlaçlar";
+}
+
+<h2 class="text-danger">Kritik Stoktaki İlaçlar</h2>
+
+@if (!Model.Any())
+{
+    <p class="text-success">Kritik stokta ilaç bulunmamaktadır.</p>
+}
+else
+{
+    <table class="table table-bordered table-striped">
+        <thead class="table-dark">
+            <tr>
+                <th>İlaç Adı</th>
+                <th>Kategori</th>
+                <th>Tedarikçi</th>
+                <th>Adet</th>
+                <th>Kritik Adet</th>
+                <th>Son Tüketim</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr class="table-danger">
+                    <td>@item.IlacAdi</td>
+                    <td>@item.Kategori?.KategoriAdi</td>
+                    <td>@item.Tedarikci?.TedarikciAdi</td>
+                    <td>@item.Adet</td>
+                    <td>@item.KritikAdet</td>
+                    <td>@item.SonTuketim.ToShortDateString()</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}

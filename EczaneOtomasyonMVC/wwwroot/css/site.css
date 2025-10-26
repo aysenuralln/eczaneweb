@@ -1,0 +1,44 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+
+
+
+body {
+    margin-bottom: 60px;
+}
+@ {
+    ViewData ["Title"] = "Kullanýcý Giriþi";
+}
+
+<h2 class="text-center mt-5" > Kullanýcý Giriþi</h2 >
+
+<div class="container mt-5" style="max-width: 400px;" >
+<form asp-action="Login" method="post" >
+<div class="mb-3" >
+<label for="KullaniciAdi" class="form-label" > Kullanýcý Adý</label >
+<input type="text" class="form-control" id="KullaniciAdi" name="KullaniciAdi" required >
+</div >
+<div class="mb-3" >
+<label for="Sifre" class="form-label" > Þifre</label >
+<input type="password" class="form-control" id="Sifre" name="Sifre" required >
+</div >
+<button type="submit" class="btn btn-primary w-100" > Giriþ Yap</button >
+</form >
+</div >

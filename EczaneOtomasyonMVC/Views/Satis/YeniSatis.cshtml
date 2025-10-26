@@ -1,0 +1,24 @@
+﻿@model EczaneOtomasyonMVC.Models.Satis
+
+@{
+    ViewData["Title"] = "Yeni Satış Ekle";
+}
+
+<h2>Yeni Satış Ekle</h2>
+
+<form asp-action="YeniSatis" method="post">
+    <div class="form-group">
+        <label>İlaç</label>
+        <select asp-for="IlacID" class="form-control" asp-items="ViewBag.Ilaclar"></select>
+    </div>
+    <div class="form-group">
+        <label>Kullanıcı</label>
+        <select asp-for="KullaniciID" class="form-control" asp-items="ViewBag.Kullanicilar"></select>
+    </div>
+    <div class="form-group">
+        <label>Adet</label>
+        <input asp-for="Adet" class="form-control" />
+    </div>
+    
+    <button type="submit" class="btn btn-success mt-3">Satışı Kaydet</button>
+</form>

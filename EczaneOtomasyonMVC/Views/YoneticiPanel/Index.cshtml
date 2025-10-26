@@ -1,0 +1,15 @@
+﻿@{
+    var kullaniciAdi = Context.Session.GetString("KullaniciAdi");
+    var adSoyad = Context.Session.GetString("AdSoyad");
+    var rol = Context.Session.GetString("Rol");
+}
+
+<h2>Hoşgeldiniz, @adSoyad (@kullaniciAdi) - Rol: @rol</h2>
+<h2>Yönetici Paneli</h2>
+
+<ul>
+    <li><a href="/Ilac/Index">İlaçlar</a></li>
+    <li><a href="/Kategori/Index">Kategoriler</a></li>
+    <li><a href="/Tedarikci/Index">Tedarikçiler</a></li>
+    <li><a href="/Kullanici/Index">Kullanıcılar</a></li> <!-- Sadece yönetici görür -->
+</ul>

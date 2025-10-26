@@ -1,0 +1,678 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\views\\ilac\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\views\\ilac\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\controllers\\homecontroller1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\controllers\\homecontroller1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\controllers\\calisanpanelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\controllers\\calisanpanelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\controllers\\ilaccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\controllers\\ilaccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\controllers\\yoneticipanelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\controllers\\yoneticipanelcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\views\\ilac\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\views\\ilac\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\controllers\\homecontroller2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\controllers\\homecontroller2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\controllers\\kategoricontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\controllers\\kategoricontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\controllers\\kullanicicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\controllers\\kullanicicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\controllers\\satiscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\controllers\\satiscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\views\\yoneticipanel\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\views\\yoneticipanel\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\views\\kullanici\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\views\\kullanici\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\views\\kullanici\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\views\\kullanici\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\views\\kullanici\\liste.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\views\\kullanici\\liste.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\views\\kullanici\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\views\\kullanici\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\views\\ilac\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\views\\ilac\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\views\\calisanpanel\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\views\\calisanpanel\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\controllers\\tedarikcicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\controllers\\tedarikcicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\views\\satis\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\views\\satis\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\views\\satis\\yenisatis.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\views\\satis\\yenisatis.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\models\\satis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\models\\satis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\views\\kategori\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\views\\kategori\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\views\\tedarikci\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\views\\tedarikci\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\migrations\\20250722115347_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\migrations\\20250722115347_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\migrations\\20250715184510_ilkkurulum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\migrations\\20250715184510_ilkkurulum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\models\\tedarikci.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\models\\tedarikci.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\models\\kategori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\models\\kategori.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\models\\ilac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\models\\ilac.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\models\\kullanici.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\models\\kullanici.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\views\\ilac\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\views\\ilac\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\models\\eczanedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\models\\eczanedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\migrations\\20250723132623_satistablosuekleme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\migrations\\20250723132623_satistablosuekleme.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\views\\ilac\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\views\\ilac\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\views\\ilac\\kritikstok.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\views\\ilac\\kritikstok.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|c:\\users\\aysenur\\desktop\\denemeler\\eczaneotomasyonmvc\\eczaneotomasyonmvc\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6AAFAB81-996E-43B0-AA3A-A04011F70B32}|EczaneOtomasyonMVC\\EczaneOtomasyonMVC.csproj|solutionrelative:eczaneotomasyonmvc\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeController2.cs",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Controllers\\HomeController2.cs",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Controllers\\HomeController2.cs",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Controllers\\HomeController2.cs",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Controllers\\HomeController2.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAgwFIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T19:12:40.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController1.cs",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Controllers\\HomeController1.cs",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Controllers\\HomeController1.cs",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Controllers\\HomeController1.cs",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Controllers\\HomeController1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T19:07:09.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CalisanPanelController.cs",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Controllers\\CalisanPanelController.cs",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Controllers\\CalisanPanelController.cs",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Controllers\\CalisanPanelController.cs",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Controllers\\CalisanPanelController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T08:02:42.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Views\\Ilac\\Create.cshtml",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Views\\Ilac\\Create.cshtml",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Views\\Ilac\\Create.cshtml",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Views\\Ilac\\Create.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAB0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-16T05:47:23.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "KategoriController.cs",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Controllers\\KategoriController.cs",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Controllers\\KategoriController.cs",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Controllers\\KategoriController.cs",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Controllers\\KategoriController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T11:54:09.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwB4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-18T06:33:48.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\appsettings.json",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\appsettings.json",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\appsettings.json",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-15T18:10:35.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\appsettings.Development.json",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-15T18:10:49.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Program.cs",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Program.cs",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Program.cs",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T18:20:38.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IlacController.cs",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Controllers\\IlacController.cs",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Controllers\\IlacController.cs",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Controllers\\IlacController.cs",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Controllers\\IlacController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-16T05:43:39.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "SatisController.cs",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Controllers\\SatisController.cs",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Controllers\\SatisController.cs",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Controllers\\SatisController.cs",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Controllers\\SatisController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T12:52:05.458Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "YoneticiPanelController.cs",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Controllers\\YoneticiPanelController.cs",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Controllers\\YoneticiPanelController.cs",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Controllers\\YoneticiPanelController.cs",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Controllers\\YoneticiPanelController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T06:03:50.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "KullaniciController.cs",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Controllers\\KullaniciController.cs",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Controllers\\KullaniciController.cs",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Controllers\\KullaniciController.cs",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Controllers\\KullaniciController.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAcwF8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T13:57:51.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Views\\Ilac\\Delete.cshtml",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Views\\Ilac\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Views\\Ilac\\Delete.cshtml",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Views\\Ilac\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-17T11:15:33.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Views\\Ilac\\Details.cshtml",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Views\\Ilac\\Details.cshtml",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Views\\Ilac\\Details.cshtml",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Views\\Ilac\\Details.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-17T12:54:09.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAcwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-23T13:47:17.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Views\\Kullanici\\Index.cshtml",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Views\\Kullanici\\Index.cshtml",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Views\\Kullanici\\Index.cshtml",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Views\\Kullanici\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-23T12:28:59.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Liste.cshtml",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Views\\Kullanici\\Liste.cshtml",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Views\\Kullanici\\Liste.cshtml",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Views\\Kullanici\\Liste.cshtml",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Views\\Kullanici\\Liste.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-23T12:14:45.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-08T12:17:54.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Views\\Kullanici\\Create.cshtml",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Views\\Kullanici\\Create.cshtml",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Views\\Kullanici\\Create.cshtml",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Views\\Kullanici\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-23T12:39:37.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Views\\Kullanici\\Login.cshtml",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Views\\Kullanici\\Login.cshtml",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Views\\Kullanici\\Login.cshtml",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Views\\Kullanici\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-22T14:02:26.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Views\\YoneticiPanel\\Index.cshtml",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Views\\YoneticiPanel\\Index.cshtml",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Views\\YoneticiPanel\\Index.cshtml",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Views\\YoneticiPanel\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-23T06:22:39.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Views\\CalisanPanel\\Index.cshtml",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Views\\CalisanPanel\\Index.cshtml",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Views\\CalisanPanel\\Index.cshtml",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Views\\CalisanPanel\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-23T08:21:59.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "TedarikciController.cs",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Controllers\\TedarikciController.cs",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Controllers\\TedarikciController.cs",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Controllers\\TedarikciController.cs",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Controllers\\TedarikciController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T11:32:36.639Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Views\\Satis\\Index.cshtml",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Views\\Satis\\Index.cshtml",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Views\\Satis\\Index.cshtml",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Views\\Satis\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-23T13:06:50.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "YeniSatis.cshtml",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Views\\Satis\\YeniSatis.cshtml",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Views\\Satis\\YeniSatis.cshtml",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Views\\Satis\\YeniSatis.cshtml",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Views\\Satis\\YeniSatis.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-23T13:13:46.148Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Satis.cs",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Models\\Satis.cs",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Models\\Satis.cs",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Models\\Satis.cs",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Models\\Satis.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T12:47:24.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "20250715184510_IlkKurulum.cs",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Migrations\\20250715184510_IlkKurulum.cs",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Migrations\\20250715184510_IlkKurulum.cs",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Migrations\\20250715184510_IlkKurulum.cs",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Migrations\\20250715184510_IlkKurulum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T18:45:10.45Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Views\\Tedarikci\\Index.cshtml",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Views\\Tedarikci\\Index.cshtml",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Views\\Tedarikci\\Index.cshtml",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Views\\Tedarikci\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-23T11:51:54.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Views\\Kategori\\Index.cshtml",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Views\\Kategori\\Index.cshtml",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Views\\Kategori\\Index.cshtml",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Views\\Kategori\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-23T12:03:05.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20250722115347_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Migrations\\20250722115347_InitialCreate.cs",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Migrations\\20250722115347_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Migrations\\20250722115347_InitialCreate.cs",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Migrations\\20250722115347_InitialCreate.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T11:53:47.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Tedarikci.cs",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Models\\Tedarikci.cs",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Models\\Tedarikci.cs",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Models\\Tedarikci.cs",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Models\\Tedarikci.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAQwBEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T18:41:38.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Kategori.cs",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Models\\Kategori.cs",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Models\\Kategori.cs",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Models\\Kategori.cs",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Models\\Kategori.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T18:40:38.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Kullanici.cs",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Models\\Kullanici.cs",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Models\\Kullanici.cs",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Models\\Kullanici.cs",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Models\\Kullanici.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-22T11:06:08.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Ilac.cs",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Models\\Ilac.cs",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Models\\Ilac.cs",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Models\\Ilac.cs",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Models\\Ilac.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAIwAYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-25T08:29:13.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Views\\Ilac\\Edit.cshtml",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Views\\Ilac\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Views\\Ilac\\Edit.cshtml",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Views\\Ilac\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-17T12:28:40.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "EczaneDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Models\\EczaneDbContext.cs",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Models\\EczaneDbContext.cs",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Models\\EczaneDbContext.cs",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Models\\EczaneDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-15T18:31:05.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "20250723132623_SatisTablosuEkleme.cs",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Migrations\\20250723132623_SatisTablosuEkleme.cs",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Migrations\\20250723132623_SatisTablosuEkleme.cs",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Migrations\\20250723132623_SatisTablosuEkleme.cs",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Migrations\\20250723132623_SatisTablosuEkleme.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-23T13:26:23.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "KritikStok.cshtml",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Views\\Ilac\\KritikStok.cshtml",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Views\\Ilac\\KritikStok.cshtml",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Views\\Ilac\\KritikStok.cshtml",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Views\\Ilac\\KritikStok.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-18T05:51:30.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Views\\Ilac\\Index.cshtml",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Views\\Ilac\\Index.cshtml",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Views\\Ilac\\Index.cshtml",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Views\\Ilac\\Index.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAIBJwBkAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-07-16T05:46:19.467Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "EczaneOtomasyonMVC\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\aysenur\\Desktop\\denemeler\\EczaneOtomasyonMVC\\EczaneOtomasyonMVC\\Properties\\launchSettings.json",
+              "RelativeToolTip": "EczaneOtomasyonMVC\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAIwBAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-07-16T06:06:35.39Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

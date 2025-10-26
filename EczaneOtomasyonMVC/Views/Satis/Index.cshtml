@@ -1,0 +1,44 @@
+﻿@model List<EczaneOtomasyonMVC.Models.Satis>
+
+@{
+    ViewData["Title"] = "Satış Listesi";
+}
+
+<h2>Satış Listesi</h2>
+
+<a class="btn btn-primary mb-3" asp-controller="Satis" asp-action="YeniSatis">Yeni Satış Ekle</a>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>#</th>
+            <th>İlaç Adı</th>
+            <th>Kullanıcı</th>
+            <th>Adet</th>
+            <th>Tarih</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (Model != null && Model.Count > 0)
+        {
+            int sayac = 1;
+            foreach (var item in Model)
+            {
+                <tr>
+                    <td>@sayac</td>
+                    <td>@item.Ilac.IlacAdi</td>
+                    <td>@item.Kullanici.AdSoyad</td>
+                    <td>@item.Adet</td>
+                    <td>@item.Tarih.ToString("dd.MM.yyyy HH:mm")</td>
+                </tr>
+                sayac++;
+            }
+        }
+        else
+        {
+            <tr>
+                <td colspan="5" class="text-center">Henüz satış kaydı yok.</td>
+            </tr>
+        }
+    </tbody>
+</table>

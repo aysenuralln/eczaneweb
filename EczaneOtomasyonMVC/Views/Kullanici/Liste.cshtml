@@ -1,0 +1,27 @@
+﻿@model List<EczaneOtomasyonMVC.Models.Kullanici>
+
+@{
+    ViewData["Title"] = "Kullanıcı Listesi";
+}
+
+<h2>Kullanıcılar</h2>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Ad Soyad</th>
+            <th>Kullanıcı Adı</th>
+            <th>Rol</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var k in Model)
+        {
+            <tr>
+                <td>@k.AdSoyad</td>
+                <td>@k.KullaniciAdi</td>
+                <td>@k.Rol</td>
+            </tr>
+        }
+    </tbody>
+</table>

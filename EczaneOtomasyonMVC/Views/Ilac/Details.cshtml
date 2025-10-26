@@ -1,0 +1,36 @@
+﻿@model EczaneOtomasyonMVC.Models.Ilac
+
+@{
+    ViewData["Title"] = "İlaç Detayları";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<div>
+    <h4>İlaç Bilgisi</h4>
+    <hr />
+    <dl class="row">
+        <dt class="col-sm-3">İlaç Adı</dt>
+        <dd class="col-sm-9">@Model.IlacAdi</dd>
+
+        <dt class="col-sm-3">Kategori</dt>
+        <dd class="col-sm-9">@Model.Kategori?.KategoriAdi</dd>
+
+        <dt class="col-sm-3">Tedarikçi</dt>
+        <dd class="col-sm-9">@Model.Tedarikci?.TedarikciAdi</dd>
+
+        <dt class="col-sm-3">Adet</dt>
+        <dd class="col-sm-9">@Model.Adet</dd>
+
+        <dt class="col-sm-3">Kritik Adet</dt>
+        <dd class="col-sm-9">@Model.KritikAdet</dd>
+
+        <dt class="col-sm-3">Son Tüketim Tarihi</dt>
+        <dd class="col-sm-9">@Model.SonTuketim.ToString("dd.MM.yyyy")</dd>
+    </dl>
+</div>
+
+<div>
+    <a asp-action="Edit" asp-route-id="@Model.IlacID" class="btn btn-warning">Düzenle</a>
+    <a asp-action="Index" class="btn btn-secondary">Listeye Dön</a>
+</div>

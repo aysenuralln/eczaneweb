@@ -1,0 +1,27 @@
+﻿@model EczaneOtomasyonMVC.Models.Kullanici
+
+@{
+    ViewBag.Title = "Kullanıcı Girişi";
+}
+
+<h2>Kullanıcı Girişi</h2>
+
+<form asp-action="Login" method="post">
+    <div>
+        <label>Kullanıcı Adı</label>
+        <input asp-for="KullaniciAdi" class="form-control" />
+        <span asp-validation-for="KullaniciAdi" class="text-danger"></span>
+    </div>
+    <div>
+        <label>Şifre</label>
+        <input asp-for="Sifre" type="password" class="form-control" />
+        <span asp-validation-for="Sifre" class="text-danger"></span>
+    </div>
+    <br />
+    <button type="submit" class="btn btn-primary">Giriş Yap</button>
+</form>
+
+@if (ViewBag.Hata != null)
+{
+    <p class="text-danger">@ViewBag.Hata</p>
+}

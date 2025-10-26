@@ -1,0 +1,53 @@
+﻿@model IEnumerable<EczaneOtomasyonMVC.Models.Ilac>
+
+@{
+    ViewData["Title"] = "İlaç Listesi";
+}
+
+<h2>İlaç Listesi</h2>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>İlaç Adı</th>
+            <th>Barkod</th>
+            <th>Adet</th>
+            <th>Kritik Adet</th>
+            <th>Kategori</th>
+            <th>Tedarikçi</th>
+            <th>Son Tüketim</th>
+            <th>İşlemler</th>
+        </tr>
+    </thead>
+    <tbody>
+        
+
+        <form asp-action="Index" method="get" class="form-inline mb-3">
+            <input type="text" name="arama" class="form-control mr-2" placeholder="İlaç, kategori veya tedarikçi ara..." value="@Context.Request.Query["arama"]" />
+            <button type="submit" class="btn btn-primary">Ara</button>
+        </form>
+
+        @foreach (var ilac in Model)
+        {
+            var kritikDurum = ilac.Adet < ilac.KritikAdet ? "table-danger" : ""; 
+            <tr class="@kritikDurum">
+                <td>@ilac.IlacAdi</td>
+                <td>@ilac.Barkod</td>
+                <td>@ilac.Adet</td>
+                <td>@ilac.KritikAdet</td>
+                <td>@ilac.Kategori?.KategoriAdi</td>
+                <td>@ilac.Tedarikci?.TedarikciAdi</td>
+                <td>@ilac.SonTuketim.ToShortDateString()</td>
+                <td>
+                    <a asp-action="Edit" asp-route-id="@ilac.IlacID" class="btn btn-warning btn-sm">Düzenle</a>
+                    <a asp-action="Details" asp-route-id="@ilac.IlacID" class="btn btn-info btn-sm">Detay</a>
+                    <a asp-action="Delete" asp-route-id="@ilac.IlacID" class="btn btn-danger btn-sm">Sil</a>
+                </td>
+            </tr>
+        }
+
+    </tbody>
+</table>
+
+<a asp-action="Create" class="btn btn-success">Yeni İlaç Ekle</a>
+<a class="btn btn-danger mb-3" href="@Url.Action("KritikStok")">Kritik Stok Uyarıları</a>
